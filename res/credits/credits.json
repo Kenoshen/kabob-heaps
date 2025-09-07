@@ -1,0 +1,44 @@
+{
+    "credits": [
+        {
+            "type": "header",
+            "value": [
+                "Level Design"
+            ]
+        },
+        {
+            "type": "content",
+            "value": [
+                "Tanner (Bit Mixer) Moore",
+                "Logan (Shader) Moore",
+                "Jake (Spearthrower) Fisher",
+                "Luke (Hardcore) Fisher",
+                "Michael (Claus) Wingfield"
+            ]
+        },
+        {
+            "type": "header",
+            "value": [
+                "Programming, Art, Music"
+            ]
+        },
+        {
+            "type": "content",
+            "value": [
+                "Michael Wingfield"
+            ]
+        },
+        {
+            "type": "header",
+            "value": [
+                ""
+            ]
+        },
+        {
+            "type": "content",
+            "value": [
+                "Made with..."
+            ]
+        }
+    ]
+}
