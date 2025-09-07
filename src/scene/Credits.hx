@@ -18,8 +18,6 @@ import h2d.Scene;
 
  */
 class Credits extends Scene {
-	// 10% padding around credits
-	public static inline var padding = 0.1;
 	// x number of pixels per second
 	public static inline var scrollSpeed = 100;
 	// location of the credits directory
@@ -64,7 +62,7 @@ class Credits extends Scene {
 				b.setScale(maxImageSize / t.height);
 			}
 			b.setPosition(center - t.width * b.scaleX * 0.5, curOffset);
-			curOffset += t.height * b.scaleY;
+			curOffset += t.height * b.scaleY + maxImageSize * 0.1;
 		}
 	}
 }

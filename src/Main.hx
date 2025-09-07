@@ -14,6 +14,7 @@ class Main extends hxd.App {
 	override function init() {
 		Res.initLocal();
 		s2d = new Credits(() -> {});
+		s2d.y += 200;
 
 		// allocate a Texture with red color and creates a 100x100 Tile from it
 		// var tile = Tile.fromColor(0xFF0000, 100, 100);
@@ -21,8 +22,7 @@ class Main extends hxd.App {
 
 	// on each frame
 	override function update(dt:Float) {
-		// increment the display bitmap rotation by 0.1 radians
-		s2d.y += 100 * dt;
+		s2d.y -= 30 * dt;
 	}
 
 	static function main() {
